@@ -1,7 +1,10 @@
 # rsync-benchmark
 
-Scripts behind an article that measures which rsync flags help, which hurt, and how rsync
-compares with scp, tar over SSH and rclone at four link speeds.
+Scripts behind the article
+[scp Took 36 Minutes. rsync -az Took 5 Seconds.](https://www.alekseialeinikov.com/en/blog/topics/devops/rsync-flags-measured-vs-scp-rclone-tar)
+
+It measures which rsync flags help, which hurt, and how rsync compares with scp, tar over SSH
+and rclone at four link speeds.
 
 | Script | What it does |
 | --- | --- |
